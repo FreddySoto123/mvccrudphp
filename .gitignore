@@ -1,0 +1,22 @@
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Configuración del editor
+.vscode/
+.idea/
+
+# Archivos temporales y logs
+*.log
+*.tmp
+
+# Archivos de entorno o configuración privada
+.env
+
+# Carpetas comunes de PHP y Composer
+vendor/
+
+# Carpetas de caché
+cache/
+logs/
+tmp/
